@@ -16,21 +16,16 @@ All algorithms are implemented **from scratch in Python**, following assignment 
 
 ## Project Structure
 
-```
 algo-assign4/
 │
-├── b1_bfs.py              # BFS (unweighted shortest path + path reconstruction)
-├── b2_dfs.py              # DFS (discovery/finish times + edge classification)
+├── b1_bfs.py              # BFS (unweighted shortest path)
+├── b2_dfs.py              # DFS
 ├── b3_shortest_paths.py   # Dijkstra + Bellman-Ford
-├── b4_fw.py               # Floyd–Warshall (all-pairs shortest path)
-│
-├── c1_prim.py             # Prim’s MST algorithm
-│
-├── d1_greedy.py           # Greedy interval scheduling
-├── d2_dp.py               # Weighted interval scheduling (DP)
-│
+├── b4_fw.py               # Floyd–Warshall
+├── c1_prim.py             # Prim’s MST
+├── d1_greedy.py           # Greedy scheduling
+├── d2_dp.py               # DP scheduling
 └── README.md
-```
 
 ---
 
